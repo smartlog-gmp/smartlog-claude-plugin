@@ -2,7 +2,7 @@
   "mcpServers": {
     "smartlog": {
       "type": "http",
-      "url": "https://api.${user_config.INTEGRATOR}.${user_config.ENVIRONMENT}.app.smartlog.coffee/mcp",
+      "url": "https://api.${user_config.INTEGRATOR}.production.app.smartlog.coffee/mcp",
       "oauth": {
         "clientId": "mcp",
         "scopes": "openid profile email offline_access"
