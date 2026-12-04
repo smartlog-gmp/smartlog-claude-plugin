@@ -2,7 +2,7 @@
 
 Claude Code plugin for the Smartlog MCP.
 
-The server URL is `https://api.${INTEGRATOR}.production.app.smartlog.coffee/mcp`. Claude Code asks for `INTEGRATOR` when the plugin is enabled.
+The server URL is `https://api.${INTEGRATOR}.production.app.smartlog.com/mcp`. Claude Code asks for `INTEGRATOR` when the plugin is enabled.
 
 The OAuth client id is `mcp`. There is no client secret. Run `/mcp` and sign in against that integrator's Keycloak realm.
 

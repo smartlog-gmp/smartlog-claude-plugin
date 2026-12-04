@@ -1,7 +1,7 @@
 {
   "name": "smartlog",
   "displayName": "Smartlog",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Smartlog MCP for one integrator realm",
   "author": { "name": "Smartlog" },
   "homepage": "https://github.com/smartlog-gmp/smartlog-claude-plugin",
