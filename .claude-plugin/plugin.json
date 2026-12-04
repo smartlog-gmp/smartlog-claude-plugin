@@ -1,17 +1,20 @@
 {
   "name": "smartlog",
   "displayName": "Smartlog",
-  "version": "1.1.1",
-  "description": "Smartlog MCP for one integrator realm",
-  "author": { "name": "Smartlog" },
-  "homepage": "https://github.com/smartlog-gmp/smartlog-claude-plugin",
+  "version": "1.2.0",
+  "description": "Connect Claude to your Smartlog environment.",
+  "author": {
+    "name": "Smartlog",
+    "url": "https://www.smartlog.com"
+  },
+  "homepage": "https://www.smartlog.com",
   "repository": "https://github.com/smartlog-gmp/smartlog-claude-plugin",
   "keywords": ["smartlog", "mcp"],
   "userConfig": {
     "INTEGRATOR": {
       "type": "string",
       "title": "Integrator",
-      "description": "Keycloak realm and API hostname label, for example smartlog or abn-cleanroom-tech",
+      "description": "Your Smartlog environment name, for example smartlog or abn-cleanroom-tech",
       "required": true
     }
   }

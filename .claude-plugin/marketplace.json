@@ -1,11 +1,13 @@
 {
   "name": "smartlog-claude",
-  "owner": { "name": "Smartlog" },
+  "owner": {
+    "name": "Smartlog"
+  },
   "plugins": [
     {
       "name": "smartlog",
       "source": "./",
-      "description": "Smartlog MCP for one integrator realm"
+      "description": "Connect Claude to your Smartlog environment."
     }
   ]
 }
